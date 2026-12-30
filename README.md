@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.png" alt="DevOps · Networking · AI Code" width="100%" />
+  <img src="./banner.png?v=2" alt="DevOps · Networking · AI Code" width="100%" />
 </p>
 
 ## Hello World! I'm Rahul, an AI-first Developer & Vibecoder 👋
