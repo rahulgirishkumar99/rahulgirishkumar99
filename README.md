@@ -1,8 +1,9 @@
+<!-- Banner Image: 1200x300px classic cinematic banner named banner.png -->
 <p align="center">
-  <img src="./banner.png?v=2" alt="DevOps · Networking · AI Code" width="100%" />
+  <img src="./banner.png?v=2" alt="RAHUL GIRISHKUMAR - DevOps · Networking · AI Code" width="100%" />
 </p>
 
-## Hello World! I'm Rahul, an AI-first Developer & Vibecoder 👋
+## Hello World!, I'm Rahul, an AI-first Developer & Vibecoder 👋:
 
 - 💻 currently learning coding basics & DevOps (and building projects with AI tools)
 - 🎓 Computer Systems Technician – Networking graduate from Centennial College
@@ -19,7 +20,7 @@
 
 ---
 
-## 💻 Tech Stack
+## 💻 Tech Stack:
 
 <p align="left">
   <!-- Networking / OS / DevOps -->
@@ -43,16 +44,18 @@
 
 ---
 
-<!-- GitHub Stats -->
-<p align="center">
-  <img src="https://raw.githubusercontent.com/rahulgirishkumar99/rahulgirishkumar99/stats/github-stats.svg" alt="Rahul's GitHub Stats" />
-</p>
-
-<!-- Contribution Snake -->
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rahulgirishkumar99/rahulgirishkumar99/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rahulgirishkumar99/rahulgirishkumar99/output/github-contribution-grid-snake.svg" />
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/rahulgirishkumar99/rahulgirishkumar99/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
-</p>
+<table width="100%" border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td width="55%" valign="top">
+      <h4>📊 GitHub Stats</h4>
+      <img src="https://raw.githubusercontent.com/rahulgirishkumar99/rahulgirishkumar99/stats/github-stats.svg" alt="Rahul's GitHub Stats" width="100%" />
+    </td>
+    <td width="45%" valign="top" align="center">
+      <h4>🐾 My Pixel Pet (Click to visit)</h4>
+      <a href="https://7petpixel.vercel.app/game" target="_blank" title="Click to visit the Pixel Pet World!">
+        <img src="https://7petpixel.vercel.app/pet/rahulgirishkumar99?species=dog&theme=dark" alt="Pixel Pet Dog" width="180px" />
+      </a>
+      <p align="center"><sub>Tracks my daily activity & streak!</sub></p>
+    </td>
+  </tr>
+</table>
