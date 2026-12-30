@@ -45,7 +45,7 @@
 
 <!-- GitHub Stats -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rahulgirishkumar99&show_icons=true&theme=radical" alt="Rahul's GitHub Stats" />
+  <img src="https://raw.githubusercontent.com/rahulgirishkumar99/rahulgirishkumar99/stats/github-stats.svg" alt="Rahul's GitHub Stats" />
 </p>
 
 <!-- Contribution Snake -->
