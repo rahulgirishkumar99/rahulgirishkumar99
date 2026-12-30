@@ -53,7 +53,7 @@
     <td width="45%" valign="top" align="center">
       <h4>🐾 My Pixel Pet (Click to visit)</h4>
       <a href="https://7petpixel.vercel.app/game" target="_blank" title="Click to visit the Pixel Pet World!">
-        <img src="https://7petpixel.vercel.app/pet/rahulgirishkumar99?species=dog&theme=dark" alt="Pixel Pet Dog" width="180px" />
+        <img src="https://7petpixel.vercel.app/api/pet?user=rahulgirishkumar99&species=dog&theme=dark" alt="Pixel Pet Dog" width="180px" />
       </a>
       <p align="center"><sub>Tracks my daily activity & streak!</sub></p>
     </td>
